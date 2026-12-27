@@ -271,7 +271,10 @@ export default function DonateSection() {
     The bank transfer is still awaiting verification.
     Your final verified receipt will be available after
     Admin verification(Made by Yash Raj).
+<<<<<<< HEAD
 
+=======
+>>>>>>> ae194a5 (Update donation section)
   </p>
 
   <button
