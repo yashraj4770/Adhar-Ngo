@@ -1,0 +1,19 @@
+{
+  "builds": [
+    {
+      "src": "frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": { "distDir": "frontend/dist" }
+    },
+    { "src": "backend/api/index.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "backend/api/index.js" },
+    { "src": "/assets/(.*)", "dest": "frontend/assets/$1" },
+    {
+      "src": "/(.*\\.(?:html|js|css|svg|png|jpg|jpeg|ico|woff2?|webmanifest))",
+      "dest": "frontend/$1"
+    },
+    { "src": "/(.*)", "dest": "frontend/index.html" }
+  ]
+}
