@@ -242,7 +242,7 @@ export default function DonateSection() {
                   Details submitted.
                 </h3>
                 <p className="mt-4 text-sm font-light leading-relaxed text-muted-foreground">
-                  Thank you, {result.name}. Your submitted contribution of{" "}
+                  Thank you {result.name}. Your submitted contribution of{" "}
                   <span className="font-semibold text-foreground">₹{result.amount}</span>{" "}
                   has been submitted for verification.
                 </p>
@@ -270,7 +270,8 @@ export default function DonateSection() {
     Your donation acknowledgement is ready to download.
     The bank transfer is still awaiting verification.
     Your final verified receipt will be available after
-    Admin verification.
+    Admin verification(Made by Yash Raj).
+
   </p>
 
   <button
