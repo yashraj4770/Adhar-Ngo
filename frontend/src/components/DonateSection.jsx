@@ -270,7 +270,7 @@ export default function DonateSection() {
     Your donation acknowledgement is ready to download.
     The bank transfer is still awaiting verification.
     Your final verified receipt will be available after
-    Admin verification(Made by Yash Raj).
+    Admin verification.
   </p>
 
   <button
